@@ -1,0 +1,10 @@
+# FAISS index (besar, hasil generate)
+batik_index.faiss
+
+# Numpy hasil generate
+embeddings.npy
+filenames.npy
+
+# Cache & env
+__pycache__/
+rag_env/
